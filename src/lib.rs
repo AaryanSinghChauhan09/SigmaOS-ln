@@ -16,14 +16,6 @@ pub struct LnOpts {
     pub target_dir: bool,
 }
 
-fn link_name(target: &Path, linkpath: &Path) -> PathBuf {
-    if linkpath.is_dir() {
-        linkpath.join(target.file_name().unwrap_or_default())
-    } else {
-        linkpath.to_path_buf()
-    }
-}
-
 /// Perform ln for given args (last arg may be dir when >2 operands).
 pub fn ln(args: &[String], opts: &LnOpts) -> io::Result<Vec<(String, String)>> {
     if args.len() < 2 {
