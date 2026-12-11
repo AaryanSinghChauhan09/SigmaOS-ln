@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-ln"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "ln(1)-compatible filesystem operation"
+upstream = []
+
+[contract]
+provides = ["ln"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "ln integration tests green"
+next_milestone = "Maintained"
