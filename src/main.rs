@@ -303,7 +303,7 @@ fn parse_args(args: &[Vec<u8>], pr: &[u8]) -> Parsed {
                     found = Some(matches[0]);
                 } else if matches.len() > 1 {
                     let mut msg = b"option '--".to_vec();
-                    msg.extend_from_slice(name);
+                    msg.extend_from_slice(body);
                     msg.extend_from_slice(b"' is ambiguous; possibilities:");
                     for m in &matches {
                         msg.extend_from_slice(b" '--");
@@ -317,7 +317,7 @@ fn parse_args(args: &[Vec<u8>], pr: &[u8]) -> Parsed {
                 Some(lo) => lo,
                 None => {
                     let mut msg = b"unrecognized option '--".to_vec();
-                    msg.extend_from_slice(name);
+                    msg.extend_from_slice(body);
                     msg.push(b'\'');
                     usage_error(&msg);
                 }
