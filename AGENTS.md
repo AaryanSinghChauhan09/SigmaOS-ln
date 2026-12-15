@@ -23,4 +23,14 @@ cargo fmt --check
 
 ## Component notes
 
-- ln(1)-compatible filesystem operation
+- ln(1)-compatible filesystem link creator
+- Faithful port of GNU coreutils ln.c + backupfile.c/backup-find.c +
+  file-set.c + same.c + force-link.c + relpath.c semantics:
+  getopt_long "bdfinrst:vFLPS:T" emulation (permute, unique-prefix,
+  POSIXLY_CORRECT), --backup optional arg + VERSION_CONTROL/SIMPLE_BACKUP_SUFFIX
+  env, numbered backup scan (.~N~ carry), -i yesno stdin prompt, -L/-P/-r
+  canonicalization, same-nameat detection, dest-set clobber protection
+  (link(1) data-loss guard), force_linkat/force_symlinkat CuXXXXXX temp+renameat,
+  verbatim argv[0], GNU-exact help/version + translation-note splice.
+- Differential contract: stdout/stderr/exit + resulting link types,
+  backup names, and inode identity byte-identical to GNU ln 9.4.
