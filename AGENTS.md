@@ -34,3 +34,7 @@ cargo fmt --check
   verbatim argv[0], GNU-exact help/version + translation-note splice.
 - Differential contract: stdout/stderr/exit + resulting link types,
   backup names, and inode identity byte-identical to GNU ln 9.4.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-ln-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
