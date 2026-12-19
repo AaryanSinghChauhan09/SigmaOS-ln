@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ln-maintenance
-description: Maintain SigmaOS-ln (system): ln(1)-compatible filesystem operation
+description: "Maintain SigmaOS-ln (system): ln(1)-compatible filesystem operation"
 ---
 
 # SigmaOS-ln Maintenance & Parity Skill
