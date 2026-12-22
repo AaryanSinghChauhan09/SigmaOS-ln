@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  ln
+- Provides:  `ln`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
